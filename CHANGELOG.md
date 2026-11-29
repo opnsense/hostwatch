@@ -1,3 +1,7 @@
+1.0.14
+
+- Fix unbounded WAL growth by fully draining the UPSERT result set, allowing SQLite to reach SQLITE_DONE and trigger automatic checkpointing
+
 1.0.13
 
 - Optional periodic cleanups for ipv4/ipv6 addresses
