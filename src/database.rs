@@ -16,7 +16,7 @@ pub struct HostInfo {
     pub ether_address: Option<String>,
     pub real_ether_address: Option<String>, /* for arp the announcement may differ */
     /* result data */
-    pub id: Option<i32>,
+    pub id: Option<i64>,
     pub first_seen: Option<String>,
     pub last_seen: Option<String>,
     pub prev_ether_address: Option<String>,
