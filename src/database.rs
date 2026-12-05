@@ -189,7 +189,7 @@ impl Database {
         let sql = "
             insert into hosts (protocol, interface_name, ether_address, real_ether_address, ip_address, update_interval_sec)
             values (?1, ?2, ?3, ?4, ?5, 0)
-            on conflict do update set last_seen = current_timestamp,
+            on conflict(protocol, interface_name, ip_address) do update set last_seen = current_timestamp,
                 ether_address = excluded.ether_address,
                 real_ether_address = excluded.real_ether_address,
                 prev_ether_address = case
